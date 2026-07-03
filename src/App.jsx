@@ -1,15 +1,17 @@
 
 import './App.css'
-import Login from './components/Login'
-import RegistrationForm from './components/RegistrationForm'
+import Contact from './components/Contact'
+// import Login from './components/Login'
+// import RegistrationForm from './components/RegistrationForm'
 
 function App() {
 
 
   return (
     <>
-      <RegistrationForm/>
-      <Login/>
+      {/* <RegistrationForm/>
+      <Login/> */}
+      <Contact/>
     </>
   )
 }
