@@ -1,6 +1,5 @@
 import { useState } from "react"
 
-
 const RegistrationForm = () => {
     const [employees, setEmployees] = useState({
         firstName: "",
